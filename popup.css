@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e9eff7; /* Softer background color */
+}
+
+.container {
+    width: 320px; /* Slightly wider for better spacing */
+    background-color: #ffffff;
+    padding: 25px; /* More padding for better readability */
+    border-radius: 15px; /* More rounded for modern look */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Stronger shadow for depth */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px); /* Subtle hover effect */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    font-size: 26px; /* Slightly larger title */
+    margin-bottom: 25px;
+    color: #1a1a1a; /* Darker color for better contrast */
+    font-weight: 600; /* Make heading bolder */
+}
+
+p {
+    margin: 0;
+    margin-bottom: 15px; /* Increased spacing for better readability */
+    color: #555555; /* Softer text color */
+    font-size: 15px; /* Slightly larger for better legibility */
+}
+
+.switch {
+    display: inline-block;
+    position: relative;
+    width: 50px;
+    height: 26px; /* Larger switch for easier toggling */
+    margin-bottom: 20px; /* More spacing */
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+    border-radius: 50px; /* More rounded slider */
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Slight shadow for the toggle */
+}
+
+input:checked + .slider {
+    background-color: #4caf50; /* More vibrant active color */
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 5px rgba(0, 150, 136, 0.4); /* Soft focus effect */
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(24px);
+    -ms-transform: translateX(24px);
+    transform: translateX(24px);
+}
+
+select {
+    width: 100%;
+    padding: 10px; /* More padding for comfort */
+    border-radius: 6px; /* Softer edges */
+    border: 1px solid #bbb; /* Subtle border color */
+    font-size: 15px; /* Slightly larger */
+    background-color: #ffffff; /* White background */
+    color: #333333;
+    transition: border-color 0.3s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: #4caf50; /* Consistent with the toggle color */
+}
+
+/* Optional: add hover or focus effects to the select for interactivity */
+select:hover, select:focus {
+    background-color: #f9f9f9;
+}
